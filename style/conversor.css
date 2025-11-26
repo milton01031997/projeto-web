@@ -1,0 +1,15 @@
+:root{--bg:#f4f6f8;--card:#ffffff;--accent:#0b74de;--muted:#6b7280}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); margin:0; padding:24px; color:#111827}
+    .container{max-width:900px;margin:0 auto}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 6px 18px rgba(16,24,40,0.06);}
+    h1{margin:0 0 8px;font-size:20px}
+    p.lead{margin:0 0 18px;color:var(--muted)}
+    .row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+    .col{flex:1;min-width:160px}
+    label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    input[type="number"], select{width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:8px;font-size:15px}
+    button{background:var(--accent);color:#fff;border:0;padding:10px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+    .result{margin-top:12px;padding:12px;border-radius:8px;background:#f8fafc;border:1px dashed #e6eefc}
+    .small{font-size:13px;color:var(--muted)}
+    footer{margin-top:16px;color:var(--muted);font-size:13px}
+    @media (max-width:560px){.row{flex-direction:column}}
